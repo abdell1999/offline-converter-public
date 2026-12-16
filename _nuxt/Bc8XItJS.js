@@ -1,1 +1,0 @@
-import{_ as e}from"./149TYIJf.js";import{e as t,j as n,o as _}from"./DiOUm0yv.js";import"./BhfVHQ30.js";import"./DRt-KivU.js";const l=t({__name:"book",setup(r){return(c,p)=>{const o=e;return _(),n(o,{locale:"en"})}}});export{l as default};

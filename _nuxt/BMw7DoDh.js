@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{H as e,N as t,_ as n}from"#entry";function r(r,i){let a=e().public.siteUrl??``;t({link:[{rel:`canonical`,href:n(a,r[i])},{rel:`alternate`,hreflang:`es`,href:n(a,r.es)},{rel:`alternate`,hreflang:`en`,href:n(a,r.en)},{rel:`alternate`,hreflang:`x-default`,href:n(a,r.es)}]})}export{r as t};

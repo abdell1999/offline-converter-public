@@ -1,0 +1,1 @@
+function e(e){let t=22+e.length,n=new ArrayBuffer(t),r=new DataView(n),i=new Uint8Array(n);return r.setUint16(0,0,!0),r.setUint16(2,1,!0),r.setUint16(4,1,!0),i[6]=0,i[7]=0,i[8]=0,i[9]=0,r.setUint16(10,1,!0),r.setUint16(12,32,!0),r.setUint32(14,e.length,!0),r.setUint32(18,22,!0),i.set(e,22),new Uint8Array(n)}export{e as encodeIco};
