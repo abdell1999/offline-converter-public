@@ -1,2 +1,0 @@
-//# allFunctionsCalledOnLoad
-import"./BoIGozAS.js";import{A as e,N as t,P as n,Q as r,X as i,k as a,p as o,rt as s,ut as c}from"#entry";import{t as l}from"./BMw7DoDh.js";import{t as u}from"./7TTZVKW8.js";var d=s({__name:`en`,setup(s){a(`en`);let{t:d}=e(),f=i(()=>d(`seo.homeTitle`)),p=i(()=>d(`seo.homeDescription`));return n({title:f,description:p,ogTitle:f,ogDescription:p}),t({htmlAttrs:{lang:`en`}}),l({es:o(`es`),en:o(`en`)},`en`),(e,t)=>(c(),r(u))}});export{d as default};
