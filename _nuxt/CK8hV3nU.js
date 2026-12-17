@@ -1,2 +1,0 @@
-//# allFunctionsCalledOnLoad
-import"./BoIGozAS.js";import{Q as e,rt as t,ut as n}from"#entry";import{t as r}from"./plsSoHii.js";var i=t({__name:`book`,setup(t){return(t,i)=>(n(),e(r,{locale:`en`}))}});export{i as default};
