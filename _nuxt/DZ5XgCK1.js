@@ -1,2 +1,0 @@
-//# allFunctionsCalledOnLoad
-import"./BoIGozAS.js";import{G as e,T as t,at as n,gt as r,it as i,jt as a,lt as o,q as s,w as c}from"#entry";import{n as l,t as u}from"./DuWhbz5-.js";var d=o({__name:`[slug]`,setup(o){let d=e().params.slug,f=c(d,`es`),p=f?null:t(d,`es`);if(!f&&!p)throw s({statusCode:404,statusMessage:`Conversión no encontrada`,fatal:!0});return(e,t)=>a(f)?(r(),i(l,{key:0,mode:a(f),locale:`es`},null,8,[`mode`])):a(p)?(r(),i(u,{key:1,pair:a(p),locale:`es`},null,8,[`pair`])):n(``,!0)}});export{d as default};
