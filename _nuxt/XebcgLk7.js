@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import"./BoIGozAS.js";import{Ct as e,dt as t,gt as n}from"#entry";import{t as r}from"./CVZ1RjuL.js";var i=n({__name:`index`,setup(n){return(n,i)=>(e(),t(r,{locale:`es`}))}});export{i as default};
