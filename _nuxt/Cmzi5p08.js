@@ -1,2 +1,0 @@
-//# allFunctionsCalledOnLoad
-import{I as e,Tt as t,ct as n,gt as r,it as i,lt as a,nt as o,y as s,z as c}from"#entry";import{t as l}from"./Bfixe7Ac.js";import{t as u}from"./Bp2hmJxk.js";import{t as d}from"./6c-50X3U.js";var f=a({__name:`index`,setup(a){let{t:f,locale:p}=e(),m=o(()=>f(`seo.homeTitle`)),h=o(()=>f(`seo.homeDescription`));return c({htmlAttrs:{lang:o(()=>p.value)}}),l({title:m,description:h,paths:{es:s(`es`),en:s(`en`)},locale:`es`}),(e,a)=>(r(),i(u,null,{default:t(()=>[n(d)]),_:1}))}});export{f as default};
