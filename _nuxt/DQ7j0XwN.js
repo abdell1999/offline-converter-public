@@ -1,2 +1,0 @@
-//# allFunctionsCalledOnLoad
-import"./BoIGozAS.js";import{Tt as e,pt as t,vt as n}from"#entry";import{t as r}from"./B3wTtbMy.js";var i=n({__name:`libro`,setup(n){return(n,i)=>(e(),t(r,{locale:`es`}))}});export{i as default};
