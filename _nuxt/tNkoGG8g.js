@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import"./BoIGozAS.js";import{Tt as e,pt as t,vt as n}from"#entry";import{t as r}from"./f7qcDNEb.js";var i=n({__name:`privacidad`,setup(n){return(n,i)=>(e(),t(r,{locale:`es`}))}});export{i as default};
