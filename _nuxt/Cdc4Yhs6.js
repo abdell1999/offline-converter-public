@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import"./BoIGozAS.js";import{Et as e,mt as t,yt as n}from"#entry";import{t as r}from"./DOPtvSu-.js";var i=n({__name:`index`,setup(n){return(n,i)=>(e(),t(r,{locale:`en`}))}});export{i as default};

@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import"./BoIGozAS.js";import{Et as e,M as t,N as n,Vt as r,ht as i,mt as a,rt as o,tt as s,yt as c}from"#entry";import{n as l,t as u}from"./CKA5geHH.js";var d=c({__name:`[slug]`,setup(c){let d=s().params.slug,f=t(d,`en`),p=f?null:n(d,`en`);if(!f&&!p)throw o({statusCode:404,statusMessage:`Conversion not found`,fatal:!0});return(t,n)=>r(f)?(e(),a(l,{key:0,mode:r(f),locale:`en`},null,8,[`mode`])):r(p)?(e(),a(u,{key:1,pair:r(p),locale:`en`},null,8,[`pair`])):i(``,!0)}});export{d as default};

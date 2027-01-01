@@ -1,2 +1,0 @@
-//# allFunctionsCalledOnLoad
-import{G as e,J as t,Pt as n,Tt as r,_t as i,dt as a,pt as o,vt as s,w as c}from"#entry";import{t as l}from"./BLQ-VwKf.js";import{n as u}from"./CY3XQ0q5.js";import{t as d}from"./Csn9N1dz.js";var f=s({__name:`index`,setup(s){let{t:f,locale:p}=e(),m=a(()=>f(`seo.homeTitle`)),h=a(()=>f(`seo.homeDescription`));return t({htmlAttrs:{lang:a(()=>p.value)}}),l({title:m,description:h,paths:{es:c(`es`),en:c(`en`)},locale:`es`}),(e,t)=>(r(),o(u,null,{default:n(()=>[i(d)]),_:1}))}});export{f as default};
